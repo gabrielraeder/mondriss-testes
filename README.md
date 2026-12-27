@@ -16,7 +16,7 @@ Ainda é um protótipo: nomes, desenhos e números mudam a cada versão.
 1. **Radmin VPN:** instale, ligue e entre na rede do Gabriel. O nome e a senha dela, pergunte ao Gabriel. Deixe o Radmin ligado
    enquanto joga.
 2. **Baixe o jogo** na [página de versões](https://github.com/gabrielraeder/mondriss-testes/releases/latest): em "Assets", o arquivo que
-   começa com `NovoJogo-`. Os dois "Source code" não são o jogo.
+   começa com `Mondriss-`. Os dois "Source code" não são o jogo.
 3. **Extraia:** botão direito no arquivo baixado, "Extrair tudo...". De dentro do zip o jogo não abre.
 4. Na pasta extraída, **dois cliques em `Jogar`** (ou `Jogar.bat`).
 5. **Crie a sua conta:** invente um usuário e uma senha, de 6 letras ou mais, e clique em Entrar. A conta nasce na hora. Anote: das próximas
