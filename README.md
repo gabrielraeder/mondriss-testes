@@ -6,6 +6,8 @@ Ainda é um protótipo: nomes, desenhos e números mudam a cada versão. Os dese
 **[Baixar o Mondriss-Instalar.exe](https://github.com/gabrielraeder/mondriss-testes/releases/latest/download/Mondriss-Instalar.exe)**
 ([o que mudou na versão mais nova](https://github.com/gabrielraeder/mondriss-testes/releases/latest))
 
+**[Abrir o guia do Mondriss](https://mondriss.dogworkstv.com)**: mapas, monstros e o que largam, itens, classes, missões e onde caçar no seu nível.
+
 ## O que você precisa
 
 - Windows 10 ou 11, de 64 bits, e uns 350 MB livres para instalar.
