@@ -1,0 +1,6 @@
+# O que esta na pasta e nao vai ao ar: tudo o que comeca por ponto (.git, .wrangler, .gitignore) e a configuracao.
+.*
+/wrangler.jsonc
+/package.json
+/package-lock.json
+node_modules

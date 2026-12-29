@@ -1,0 +1,11 @@
+{
+  // Como o Cloudflare publica este ramo (Workers, so arquivos). O nome tem de ser o do projeto no painel.
+  "name": "mondriss-guia",
+  "compatibility_date": "2026-12-17",
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": ".",
+    // Endereco errado mostra a 404.html.
+    "not_found_handling": "404-page"
+  }
+}
