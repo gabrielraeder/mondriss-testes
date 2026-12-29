@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Início · Guia de Mondriss</title>
+<meta name="description" content="O guia do Mondriss: mapas, monstros, itens, missões e classes, com os dados da versão que está no ar.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3B2416">
+<link rel="icon" href="arte/icone.webp">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body data-raiz="">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo"><div class="largura">
+<a class="marca" href="index.html">Mondriss <small>guia</small></a>
+<nav aria-label="Partes do guia"><a href="mapas/index.html">Mapas</a><a href="monstros/index.html">Monstros</a><a href="itens/index.html">Itens</a><a href="missoes/index.html">Missões</a><a href="classes/index.html">Classes</a><a href="cacar/index.html">Onde caçar</a></nav>
+
+</div></header>
+<main id="conteudo" class="largura">
+
+<div class="capa" style="--x:50.0%;--y:50.0%"><img src="arte/mundo.webp" alt="">
+<div class="chamada"><h1>O que você quer saber?</h1><search class="busca grande"><label class="so-leitor" for="busca">Buscar no guia</label>
+<input id="busca" type="search" placeholder="Mapa, monstro, item..." autocomplete="off" role="combobox" aria-expanded="false" aria-controls="achados" aria-autocomplete="list">
+<ul id="achados" role="listbox" aria-label="Resultados" hidden></ul></search></div></div>
+<div class="janela pergunta"><h2>Onde caço no meu nível?</h2><div class="dentro"><form class="nivel" action="cacar/index.html"><label for="nivel">Seu nível</label><input id="nivel" name="nivel" type="number" inputmode="numeric" min="1" max="99" required><button>Mostrar os lugares</button></form></div></div>
+<div class="tres">
+<section class="janela " id="mapas"><h2>Por onde começar</h2><div class="dentro"><ul class="entradas"><li data-nivel="0"><a class="entrada" href="mapas/campos-de-colmeal.html"><img src="arte/mapas/campos-de-colmeal.webp" alt="" width="96" height="96" loading="lazy">
+<span><b>Campos de Colmeal</b><small>Nível 2 a 5<br>Vila: Feira do Moinho</small></span></a></li><li data-nivel=""><a class="entrada" href="mapas/colmeal.html"><img src="arte/mapas/colmeal.webp" alt="" width="96" height="96" loading="lazy">
+<span><b>Colmeal</b><small>Cidade, sem monstros</small></span></a></li><li data-nivel="0"><a class="entrada" href="mapas/charco-do-moinho.html"><img src="arte/mapas/charco-do-moinho.webp" alt="" width="96" height="96" loading="lazy">
+<span><b>Charco do Moinho</b><small>Nível 6 a 8<br>Vila: Palafitas</small></span></a></li><li data-nivel="0 1"><a class="entrada" href="mapas/pomar-velho.html"><img src="arte/mapas/pomar-velho.webp" alt="" width="96" height="96" loading="lazy">
+<span><b>Pomar Velho</b><small>Nível 6 a 17</small></span></a></li><li data-nivel="0 1"><a class="entrada" href="mapas/outeiro-da-estrela.html"><img src="arte/mapas/outeiro-da-estrela.webp" alt="" width="96" height="96" loading="lazy">
+<span><b>Outeiro da Estrela</b><small>Nível 7 a 11<br>Vila: Casa da Luneta</small></span></a></li><li data-nivel="0 1"><a class="entrada" href="mapas/hortas-da-muralha.html"><img src="arte/mapas/hortas-da-muralha.webp" alt="" width="96" height="96" loading="lazy">
+<span><b>Hortas da Muralha</b><small>Nível 7 a 14<br>Vila: Sino das Hortas</small></span></a></li></ul><p class="todos"><a href="mapas/index.html">Os 31 mapas</a></p></div></section>
+<section class="janela " id="monstros"><h2>Os primeiros monstros</h2><div class="dentro"><ul class="entradas"><li data-nivel="0" data-elemento="Vento" data-jeito="manso"><a class="entrada" href="monstros/abelhudo.html">
+<span class="quadro"><picture><source srcset="arte/monstros/abelhudo-mexe.webp" media="(prefers-reduced-motion: no-preference)"><img class="pixel" src="arte/monstros/abelhudo.webp" alt="" width="70" height="78"></picture></span><span><b>Abelhudo</b><small>Nível 2 · <span class="el vento">Vento</span><br>Manso</small></span></a></li><li data-nivel="0" data-elemento="Neutro" data-jeito="manso"><a class="entrada" href="monstros/pato-lele-de-mel.html">
+<span class="quadro"><picture><source srcset="arte/monstros/pato_lele_de_mel-mexe.webp" media="(prefers-reduced-motion: no-preference)"><img class="pixel" src="arte/monstros/pato_lele_de_mel.webp" alt="" width="75" height="63"></picture></span><span><b>Pato-lelé-de-mel</b><small>Nível 3 · <span class="el neutro">Neutro</span><br>Manso</small></span></a></li><li data-nivel="0" data-elemento="Terra" data-jeito="manso"><a class="entrada" href="monstros/nabao.html">
+<span class="quadro"><picture><source srcset="arte/monstros/nabao-mexe.webp" media="(prefers-reduced-motion: no-preference)"><img class="pixel" src="arte/monstros/nabao.webp" alt="" width="69" height="88"></picture></span><span><b>Nabão</b><small>Nível 4 · <span class="el terra">Terra</span><br>Manso</small></span></a></li><li data-nivel="0" data-elemento="Terra" data-jeito="manso"><a class="entrada" href="monstros/carneiro-lanudo.html">
+<span class="quadro"><picture><source srcset="arte/monstros/carneiro_lanudo-mexe.webp" media="(prefers-reduced-motion: no-preference)"><img class="pixel" src="arte/monstros/carneiro_lanudo.webp" alt="" width="92" height="82"></picture></span><span><b>Carneiro-lanudo</b><small>Nível 5 · <span class="el terra">Terra</span><br>Manso</small></span></a></li><li data-nivel="0" data-elemento="Terra" data-jeito="bravo"><a class="entrada" href="monstros/toupeirao.html">
+<span class="quadro"><picture><source srcset="arte/monstros/toupeirao-mexe.webp" media="(prefers-reduced-motion: no-preference)"><img class="pixel" src="arte/monstros/toupeirao.webp" alt="" width="102" height="93"></picture></span><span><b>Toupeirão</b><small>Nível 6 · <span class="el terra">Terra</span><br>Ataca quem chega perto</small></span></a></li><li data-nivel="0" data-elemento="Vento" data-jeito="manso"><a class="entrada" href="monstros/corvelho.html">
+<span class="quadro"><picture><source srcset="arte/monstros/corvelho-mexe.webp" media="(prefers-reduced-motion: no-preference)"><img class="pixel" src="arte/monstros/corvelho.webp" alt="" width="64" height="70"></picture></span><span><b>Corvelho</b><small>Nível 7 · <span class="el vento">Vento</span><br>Manso</small></span></a></li></ul><p class="todos"><a href="monstros/index.html">Os 73 monstros</a></p></div></section>
+<section class="janela " id="classes"><h2>Os caminhos</h2><div class="dentro"><ul class="entradas"><li><a class="entrada" href="classes/combatente.html"><span class="quadro"><img class="pixel" src="arte/classes/combatente_ela.webp" alt="" loading="lazy"></span><span><b>Combatente</b><small>Vira Soldado ou Arqueiro</small></span></a></li><li><a class="entrada" href="classes/novico.html"><span class="quadro"><img class="pixel" src="arte/classes/novico_ela.webp" alt="" loading="lazy"></span><span><b>Noviço</b><small>Vira Clérigo ou Templário</small></span></a></li><li><a class="entrada" href="classes/erudito.html"><span class="quadro"><img class="pixel" src="arte/classes/erudito_ela.webp" alt="" loading="lazy"></span><span><b>Erudito</b><small>Vira Mago ou Alquimista</small></span></a></li><li><a class="entrada" href="classes/ladino.html"><span class="quadro"><img class="pixel" src="arte/classes/ladino_ela.webp" alt="" loading="lazy"></span><span><b>Ladino</b><small>Vira Salteador ou Pirata</small></span></a></li><li><a class="entrada" href="classes/feirante.html"><span class="quadro"><img class="pixel" src="arte/classes/feirante_ela.webp" alt="" loading="lazy"></span><span><b>Feirante</b><small>Vira Mercador ou Bardo</small></span></a></li></ul><p class="todos"><a href="classes/index.html">Todas as classes</a></p></div></section></div>
+<div class="duas iguais"><section class="janela "><h2>Itens</h2><div class="dentro"><p>Quem larga, quem vende, quem troca e em que classe serve.</p><p class="todos"><a href="itens/index.html">Os 133 itens</a></p></div></section>
+<section class="janela "><h2>Missões</h2><div class="dentro"><p>Lugar por lugar, com quem as dá e a recompensa, e as provas de cada classe.</p><p class="todos"><a href="missoes/index.html">As 67 missões</a></p></div></section></div>
+</main>
+<footer><div class="largura"><p>Dados da versão <b>2026-12-29-4362f8b5</b>, tirados das tabelas do jogo. O jogo é um protótipo: nomes, números e desenhos mudam.</p>
+<p>Os desenhos foram feitos com ajuda de IA. Letras: <a href="licencas/Fraunces-OFL.txt">Fraunces</a> e <a href="licencas/NotoSans-OFL.txt">Noto Sans</a>, licença OFL.</p></div></footer>
+<script src="indice.js" defer></script>
+<script src="guia.js" defer></script>
+</body>
+</html>

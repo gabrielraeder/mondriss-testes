@@ -1,0 +1,6 @@
+# Lido pelo Cloudflare Pages. Os desenhos ficam uma hora no navegador e, por mais uma semana, aparecem na hora enquanto ele confere se
+# mudaram. As páginas, o estilo e a busca seguem o padrão do Pages: conferidos a cada visita, para uma versão nova valer logo.
+/arte/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
+/*
+  X-Frame-Options: DENY
